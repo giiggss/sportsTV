@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-08T06:56:20.724Z",
+  "updatedAt": "2026-12-08T13:58:16.561Z",
   "entries": [
+    {
+      "date": "2026-12-08",
+      "time": "19:00",
+      "league": "篮球",
+      "home": "巴塞罗那",
+      "away": "列伊达",
+      "homeScore": "105",
+      "awayScore": "75",
+      "teams": [
+        "barcelona"
+      ],
+      "source": "zhibo8-score",
+      "sport": "basketball",
+      "url": "https://www.zhibo8.cc/zhibo/nba/2026/match2145032v.htm"
+    },
     {
       "date": "2026-11-26",
       "time": "18:00",
