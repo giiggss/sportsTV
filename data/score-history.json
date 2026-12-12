@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-12T10:48:45.206Z",
+  "updatedAt": "2026-12-12T17:46:34.251Z",
   "entries": [
+    {
+      "date": "2026-12-12",
+      "time": "23:00",
+      "league": "",
+      "home": "利物浦",
+      "away": "利兹联",
+      "homeScore": "0",
+      "awayScore": "0",
+      "teams": [
+        "liverpool"
+      ],
+      "source": "zhibo8-score",
+      "sport": "football",
+      "url": "https://www.zhibo8.cc/zhibo/zuqiu/2026/match2067775v.htm"
+    },
     {
       "date": "2026-12-08",
       "time": "19:00",
