@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-15T15:10:08.778Z",
+  "updatedAt": "2026-12-15T22:41:14.319Z",
   "entries": [
+    {
+      "date": "2026-12-16",
+      "time": "04:00",
+      "league": "",
+      "home": "曼城",
+      "away": "布拉德福德",
+      "homeScore": "5",
+      "awayScore": "0",
+      "teams": [
+        "mancity"
+      ],
+      "source": "zhibo8-score",
+      "sport": "football",
+      "url": "https://www.zhibo8.cc/zhibo/zuqiu/2026/match2329156vplayer.htm"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "04:00",
+      "league": "",
+      "home": "萨拉戈萨",
+      "away": "巴塞罗那",
+      "homeScore": "0",
+      "awayScore": "3",
+      "teams": [
+        "barcelona"
+      ],
+      "source": "zhibo8-score",
+      "sport": "football",
+      "url": "https://www.zhibo8.cc/zhibo/zuqiu/2026/match2348560v.htm"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "03:45",
+      "league": "篮球",
+      "home": "皇家马德里",
+      "away": "拜仁慕尼黑",
+      "homeScore": "99",
+      "awayScore": "100",
+      "teams": [
+        "realmadrid",
+        "bayern"
+      ],
+      "source": "zhibo8-score",
+      "sport": "basketball",
+      "url": "https://www.zhibo8.cc/zhibo/nba/2026/match2128573v.htm"
+    },
     {
       "date": "2026-12-12",
       "time": "23:00",
